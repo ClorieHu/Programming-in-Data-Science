@@ -1,0 +1,6 @@
+model,MAE hold-out 2021–2025 | Earthquake,MAE hold-out 2021–2025 | Flood,MAE hold-out 2021–2025 | Storm,MAE rolling 1-year-ahead 2016–2025 | Earthquake,MAE rolling 1-year-ahead 2016–2025 | Flood,MAE rolling 1-year-ahead 2016–2025 | Storm
+naive (last year),10.2,45.6,14.8,9.3,20.7,10.8
+mean of last 5 years,5.3,24.4,16.6,5.9,31.7,9.0
+mean of all years,4.2,24.6,14.8,5.1,26.5,9.2
+AR(1) + constant,4.7,19.3,14.3,6.2,23.4,10.3
+Prophet,7.3,25.0,23.9,6.2,28.1,13.6
